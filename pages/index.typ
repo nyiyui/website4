@@ -49,6 +49,7 @@ My hobbies include model trains and riding railways.
 // TODO
 
 = News <news>
+- #link("https://www.julianlbauer.com/")[Julian] will be writing a blog post about an simple way to make an email application using macOS APIs!
 - I presented at today's #link("https://ospo.cc.gatech.edu/open-source-maintainers/")[OSPO Maintainers' Meeting] on software archival and preservation! Slides should be available there.
 - I voted!
 - I'm #link("https://forum.colemak.com/topic/1858-learn-colemak-in-steps-with-the-tarmak-layouts/")[transitioning] my keyboard layout from QWERTY to Colemak since the summer. Today, I #link("https://github.com/nyiyui/etc-nixos/commit/3ed11797ab8d7815f4759190f9c02f5571d09c4e")[switched] to Phase 3!
